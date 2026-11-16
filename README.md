@@ -1239,6 +1239,18 @@ A few things that will bite you when a run fails:
 - [Spider Island (2026)](https://www.imdb.com/title/tt22406048/)
 - [The Last Kiss (2026)](https://www.imdb.com/title/tt33253206/)
 - [Never After Dark (2026)](https://www.imdb.com/title/tt38589433/)
+- [Beware Boiúna (2026)](https://www.imdb.com/title/tt10377864/)
+- [Presence (2024)](https://www.imdb.com/title/tt28249919/)
+- [Insidious: Out of the Further (2026)](https://www.imdb.com/title/tt32393988/)
+- [Buddy (2026)](https://www.imdb.com/title/tt37281055/)
+- [Pinocchio: Unstrung (2026)](https://www.imdb.com/title/tt30887701/)
+- [Winnie-the-Pooh: Blood and Honey 2 (2024)](https://www.imdb.com/title/tt23330554/)
+- [Winnie-the-Pooh: Blood and Honey (2023)](https://www.imdb.com/title/tt19623240/)
+- [No Vacancy (2012)](https://www.imdb.com/title/tt1854582/)
+- [Landmine Goes Click (2015)](https://www.imdb.com/title/tt2186848/)
+- [Elevator Game (2023)](https://www.imdb.com/title/tt14013772/)
+- [Influencer (2022)](https://www.imdb.com/title/tt13309170/)
+- [Influencers (2025)](https://www.imdb.com/title/tt36833584/)
 <!-- IMDB_END -->
 
 ## IMDb Favorite People 🌟
