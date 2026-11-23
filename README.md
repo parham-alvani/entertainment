@@ -1251,6 +1251,8 @@ A few things that will bite you when a run fails:
 - [Elevator Game (2023)](https://www.imdb.com/title/tt14013772/)
 - [Influencer (2022)](https://www.imdb.com/title/tt13309170/)
 - [Influencers (2025)](https://www.imdb.com/title/tt36833584/)
+- [The Beast (2026)](https://www.imdb.com/title/tt29256561/)
+- [Fool's Gold (2008)](https://www.imdb.com/title/tt0770752/)
 <!-- IMDB_END -->
 
 ## IMDb Favorite People 🌟
@@ -1261,4 +1263,6 @@ A few things that will bite you when a run fails:
 - [Charlie Sheen](https://www.imdb.com/name/nm0000221/) — Actor, known for Two and a Half Men (2003)
 - [Kathryn Newton](https://www.imdb.com/name/nm1105980/) — Actress, known for Ant-Man and the Wasp: Quantumania (2023)
 - [Carles Torrens](https://www.imdb.com/name/nm2165066/) — Director, known for Sequence (2013)
+- [Tom Hardy](https://www.imdb.com/name/nm0362766/) — Actor, known for Inception (2010)
+- [John Cena](https://www.imdb.com/name/nm1078479/) — Actor, known for Heads of State (2025)
 <!-- IMDB_PEOPLE_END -->
