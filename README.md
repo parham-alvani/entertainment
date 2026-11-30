@@ -1253,6 +1253,17 @@ A few things that will bite you when a run fails:
 - [Influencers (2025)](https://www.imdb.com/title/tt36833584/)
 - [The Beast (2026)](https://www.imdb.com/title/tt29256561/)
 - [Fool's Gold (2008)](https://www.imdb.com/title/tt0770752/)
+- [Finding Emily (2026)](https://www.imdb.com/title/tt32499466/)
+- [Antique (2025)](https://www.imdb.com/title/tt35615501/)
+- [Chameleon (2022)](https://www.imdb.com/title/tt21818864/)
+- [Rahman 1400 (2019)](https://www.imdb.com/title/tt10196142/)
+- [Bucharest (2022)](https://www.imdb.com/title/tt23746458/)
+- [Canary Islands (2025)](https://www.imdb.com/title/tt38133442/)
+- [Mr. Leech (2025)](https://www.imdb.com/title/tt38772223/)
+- [The Last Temptation of Becky (2026)](https://www.imdb.com/title/tt40210362/)
+- [Becky (2020)](https://www.imdb.com/title/tt10314450/)
+- [The Wrath of Becky (2023)](https://www.imdb.com/title/tt20916568/)
+- [Street Fighter (2026)](https://www.imdb.com/title/tt27419420/)
 <!-- IMDB_END -->
 
 ## IMDb Favorite People 🌟
@@ -1265,4 +1276,5 @@ A few things that will bite you when a run fails:
 - [Carles Torrens](https://www.imdb.com/name/nm2165066/) — Director, known for Sequence (2013)
 - [Tom Hardy](https://www.imdb.com/name/nm0362766/) — Actor, known for Inception (2010)
 - [John Cena](https://www.imdb.com/name/nm1078479/) — Actor, known for Heads of State (2025)
+- [Neil Patrick Harris](https://www.imdb.com/name/nm0000439/) — Actor, known for A Series of Unfortunate Events (2017)
 <!-- IMDB_PEOPLE_END -->
