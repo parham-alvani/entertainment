@@ -1264,6 +1264,16 @@ A few things that will bite you when a run fails:
 - [Becky (2020)](https://www.imdb.com/title/tt10314450/)
 - [The Wrath of Becky (2023)](https://www.imdb.com/title/tt20916568/)
 - [Street Fighter (2026)](https://www.imdb.com/title/tt27419420/)
+- [Resident Evil: Afterlife (2010)](https://www.imdb.com/title/tt1220634/)
+- [Resident Evil: Retribution (2012)](https://www.imdb.com/title/tt1855325/)
+- [Resident Evil: The Final Chapter (2016)](https://www.imdb.com/title/tt2592614/)
+- [Breeder (2026)](https://www.imdb.com/title/tt9213874/)
+- [Coyotes (2025)](https://www.imdb.com/title/tt34581826/)
+- [Runner (2026)](https://www.imdb.com/title/tt31349844/)
+- [Trinity (2026)](https://www.imdb.com/title/tt37433759/)
+- [Sweetpea (2024)](https://www.imdb.com/title/tt11218290/)
+- [The Man with the Bag (2026)](https://www.imdb.com/title/tt16995302/)
+- [56 Days (2026)](https://www.imdb.com/title/tt30412869/)
 <!-- IMDB_END -->
 
 ## IMDb Favorite People 🌟
@@ -1277,4 +1287,7 @@ A few things that will bite you when a run fails:
 - [Tom Hardy](https://www.imdb.com/name/nm0362766/) — Actor, known for Inception (2010)
 - [John Cena](https://www.imdb.com/name/nm1078479/) — Actor, known for Heads of State (2025)
 - [Neil Patrick Harris](https://www.imdb.com/name/nm0000439/) — Actor, known for A Series of Unfortunate Events (2017)
+- [Wentworth Miller](https://www.imdb.com/name/nm0589505/) — Actor, known for Prison Break (2005)
+- [Ruby Rose](https://www.imdb.com/name/nm3199307/) — Actress, known for Orange Is the New Black (2013)
+- [Kirk Acevedo](https://www.imdb.com/name/nm0009716/) — Actor, known for Dawn of the Planet of the Apes (2014)
 <!-- IMDB_PEOPLE_END -->
