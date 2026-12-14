@@ -1274,6 +1274,10 @@ A few things that will bite you when a run fails:
 - [Sweetpea (2024)](https://www.imdb.com/title/tt11218290/)
 - [The Man with the Bag (2026)](https://www.imdb.com/title/tt16995302/)
 - [56 Days (2026)](https://www.imdb.com/title/tt30412869/)
+- [Clayface (2026)](https://www.imdb.com/title/tt34890576/)
+- [Christmas at the Kringles (2026)](https://www.imdb.com/title/tt42588704/)
+- [The Designer (2026)](https://www.imdb.com/title/tt27808561/)
+- [How to Rob a Bank (2026)](https://www.imdb.com/title/tt35866986/)
 <!-- IMDB_END -->
 
 ## IMDb Favorite People 🌟
