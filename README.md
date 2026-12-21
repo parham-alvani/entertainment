@@ -1286,7 +1286,7 @@ A few things that will bite you when a run fails:
 - [Lance Reddick](https://www.imdb.com/name/nm0714698/) — Actor, known for John Wick (2014)
 - [Keanu Reeves](https://www.imdb.com/name/nm0000206/) — Actor, known for The Matrix (1999)
 - [Charlie Sheen](https://www.imdb.com/name/nm0000221/) — Actor, known for Two and a Half Men (2003)
-- [Kathryn Newton](https://www.imdb.com/name/nm1105980/) — Actress, known for Ant-Man and the Wasp: Quantumania (2023)
+- [Kathryn Newton](https://www.imdb.com/name/nm1105980/) — Actress, known for Avengers: Doomsday (2026)
 - [Carles Torrens](https://www.imdb.com/name/nm2165066/) — Director, known for Sequence (2013)
 - [Tom Hardy](https://www.imdb.com/name/nm0362766/) — Actor, known for Inception (2010)
 - [John Cena](https://www.imdb.com/name/nm1078479/) — Actor, known for Heads of State (2025)
