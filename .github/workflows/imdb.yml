@@ -1,10 +1,5 @@
-# Refresh the IMDb sections of README.md every Monday. It runs on the
-# self-hosted runner parham-entertainment on Hatchup app02 (declared in
-# rahacloud/hatchup-infrastructure, host_vars/app02/github_runner.yml),
-# because parham-alvani has no GitHub Actions minutes left.
-#
-# This repository is public, so it has no pull_request trigger, and fork PRs
-# from all outside contributors need approval before any workflow runs.
+# Refresh the IMDb sections of README.md every Monday, on GitHub's own runner,
+# which is free for a public repository.
 name: imdb
 
 on:
@@ -19,7 +14,7 @@ concurrency: imdb
 
 jobs:
   update:
-    runs-on: [self-hosted, parham]
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
 
