@@ -1278,6 +1278,8 @@ A few things that will bite you when a run fails:
 - [Christmas at the Kringles (2026)](https://www.imdb.com/title/tt42588704/)
 - [The Designer (2026)](https://www.imdb.com/title/tt27808561/)
 - [How to Rob a Bank (2026)](https://www.imdb.com/title/tt35866986/)
+- [Split Rock (2026)](https://www.imdb.com/title/tt35939341/)
+- [Ghost Soldier (2026)](https://www.imdb.com/title/tt38686316/)
 <!-- IMDB_END -->
 
 ## IMDb Favorite People 🌟
